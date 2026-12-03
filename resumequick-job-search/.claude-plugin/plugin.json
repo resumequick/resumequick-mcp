@@ -11,7 +11,7 @@
   "repository": "https://github.com/resumequick/resumequick-mcp",
   "license": "MIT",
   "keywords": ["job search", "resume", "career", "interview", "job applications", "cover letter"],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://resumequick.app/en/integrations/claude",
   "supportUrl": "https://resumequick.app/en/contacts",
   "privacyPolicyUrl": "https://resumequick.app/en/privacy",
