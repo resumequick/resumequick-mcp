@@ -1,0 +1,19 @@
+{
+  "name": "resumequick-job-search",
+  "displayName": "ResumeQuick Job Search",
+  "version": "1.0.0",
+  "description": "Four job-search skills for any kind of work: find openings for the job you want, check how well a posting fits your resume, prepare for an interview, and follow up after an employer goes quiet. Each one works on your own ResumeQuick data through the ResumeQuick connector.",
+  "author": {
+    "name": "ResumeQuick",
+    "url": "https://resumequick.app"
+  },
+  "homepage": "https://resumequick.app/en/integrations/claude",
+  "repository": "https://github.com/resumequick/resumequick-mcp",
+  "license": "MIT",
+  "keywords": ["job search", "resume", "career", "interview", "job applications", "cover letter"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://resumequick.app/en/integrations/claude",
+  "supportUrl": "https://resumequick.app/en/contacts",
+  "privacyPolicyUrl": "https://resumequick.app/en/privacy",
+  "termsOfServiceUrl": "https://resumequick.app/en/terms"
+}

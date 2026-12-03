@@ -28,6 +28,7 @@ Step-by-step guides for each client live on the site and stay current there: **[
 This repository is also a plugin or extension for clients that install from Git:
 
 - **Cursor:** a Cursor plugin (`.cursor-plugin/plugin.json` and `mcp.json`). The `auth` block with `"CLIENT_ID": "cursor"` lets Cursor sign in.
+- **Claude:** the [`resumequick-job-search`](resumequick-job-search/) plugin adds four job-search skills on top of the server. In Claude Code: `/plugin install resumequick-job-search --marketplace resumequick/resumequick-mcp`.
 - **Gemini CLI:** `gemini extensions install https://github.com/resumequick/resumequick-mcp`, then `/mcp auth resumequick` to sign in.
 - **Cline and other agents:** setup steps for an agent to follow are in [`llms-install.md`](llms-install.md).
 

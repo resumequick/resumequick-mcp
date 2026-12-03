@@ -1,0 +1,22 @@
+{
+  "name": "resumequick",
+  "description": "ResumeQuick plugins for Claude: job-search skills on your own ResumeQuick data.",
+  "owner": {
+    "name": "ResumeQuick",
+    "url": "https://resumequick.app"
+  },
+  "plugins": [
+    {
+      "name": "resumequick-job-search",
+      "source": "./resumequick-job-search",
+      "description": "Find openings, check fit, prepare for interviews and follow up, on your own ResumeQuick data.",
+      "category": "productivity",
+      "keywords": [
+        "job search",
+        "resume",
+        "career",
+        "interview"
+      ]
+    }
+  ]
+}

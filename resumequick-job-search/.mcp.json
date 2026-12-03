@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "resumequick": {
+      "type": "http",
+      "url": "https://mcp.resumequick.app/mcp"
+    }
+  }
+}
