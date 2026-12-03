@@ -1,8 +1,8 @@
 {
   "name": "resumequick-job-search",
   "displayName": "ResumeQuick Job Search",
-  "version": "1.0.0",
-  "description": "Four job-search skills for any kind of work: find openings for the job you want, check how well a posting fits your resume, prepare for an interview, and follow up after an employer goes quiet. Each one works on your own ResumeQuick data through the ResumeQuick connector.",
+  "version": "1.0.1",
+  "description": "Four job-search skills for any kind of work: find openings for the job you want, check how well a posting fits your resume, prepare for an interview, and follow up after an employer goes quiet. Each one works on your own ResumeQuick data through the ResumeQuick connector. The ResumeQuick server can also delete, overwrite and share your own ResumeQuick data when you ask (delete a resume, open or close a public resume link, send you reminders); it takes no payments and sends nothing to employers. The README lists these tools.",
   "author": {
     "name": "ResumeQuick",
     "url": "https://resumequick.app"
@@ -10,7 +10,14 @@
   "homepage": "https://resumequick.app/en/integrations/claude",
   "repository": "https://github.com/resumequick/resumequick-mcp",
   "license": "MIT",
-  "keywords": ["job search", "resume", "career", "interview", "job applications", "cover letter"],
+  "keywords": [
+    "job search",
+    "resume",
+    "career",
+    "interview",
+    "job applications",
+    "cover letter"
+  ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://resumequick.app/en/integrations/claude",
   "supportUrl": "https://resumequick.app/en/contacts",
