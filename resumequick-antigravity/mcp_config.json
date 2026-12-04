@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "resumequick": {
+      "serverUrl": "https://mcp.resumequick.app/mcp",
+      "oauth": {
+        "clientId": "antigravity"
+      }
+    }
+  }
+}

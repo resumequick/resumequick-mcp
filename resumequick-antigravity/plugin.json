@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "resumequick",
+  "displayName": "ResumeQuick",
+  "version": "1.0.0",
+  "description": "Job search for any kind of work: your resume, a daily job radar, fit checks for postings, interview prep and follow-ups, on your own data.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Find me night-shift nurse jobs near Manchester",
+    "Here is a job posting. Should I apply?",
+    "I have an interview on Friday. Help me prepare"
+  ],
+  "author": {
+    "name": "ResumeQuick",
+    "url": "https://resumequick.app"
+  },
+  "homepage": "https://resumequick.app/en/integrations",
+  "repository": "https://github.com/resumequick/resumequick-mcp",
+  "license": "MIT",
+  "keywords": ["job-search", "resume", "career", "interview", "job-applications", "cover-letter"]
+}
